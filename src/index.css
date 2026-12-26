@@ -327,3 +327,8 @@ body { background: #2a0a1a; }
 @keyframes beat { from { transform: scaleY(0.25); } to { transform: scaleY(1); } }
 main { padding-bottom: 84px; }
 @media (prefers-reduced-motion: reduce) { .player .disc, .player .bars i { animation: none !important; } }
+
+/* Cards that open say so, which sets them apart from the boxes that only show things */
+.tile { cursor: pointer; border-color: rgba(244, 194, 215, 0.55); }
+.tile { position: relative; padding-bottom: 1.8rem; }
+.tile-cta { position: absolute; right: 12px; bottom: 8px; font-size: 0.72rem; font-style: italic; color: var(--blush); opacity: 0.85; }

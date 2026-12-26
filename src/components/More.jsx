@@ -49,7 +49,7 @@ function Shelf({ id, eyebrow, title, items }) {
       <div className="shelf">
         {items.map((it, n) => (
           <button key={it.label} className={`tile glass${seen.includes(n) ? ' seen' : ''}`} onClick={() => { setOpen(n); setSeen([...seen, n]) }}>
-            <span className="tile-num">{n + 1}</span><span>{it.label}</span>
+            <span className="tile-num">{n + 1}</span><span>{it.label}</span><span className="tile-cta">Click</span>
           </button>
         ))}
       </div>
